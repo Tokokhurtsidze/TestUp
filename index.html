@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TestUp — To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>TestUp</h1>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-toggle__icon">🌙</span>
+      </button>
+    </header>
+
+    <form id="todoForm" class="todo-form" autocomplete="off">
+      <input
+        id="todoInput"
+        class="todo-form__input"
+        type="text"
+        placeholder="What needs to be done?"
+        maxlength="120"
+        required
+      />
+      <button type="submit" class="todo-form__button">Add</button>
+    </form>
+
+    <section class="filters" role="tablist">
+      <button class="filter is-active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="completed">Completed</button>
+    </section>
+
+    <ul id="todoList" class="todo-list"></ul>
+
+    <footer class="app__footer">
+      <span id="counter">0 items left</span>
+      <button id="clearCompleted" class="link-button">Clear completed</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
